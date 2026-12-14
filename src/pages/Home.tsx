@@ -73,7 +73,7 @@ function Home() {
           >
             <div className="portrait-frame">
               <img
-                src="/gretta.jpg"
+                src="/gretta-optimized.webp"
                 alt="Gretta Varria"
                 className="portrait-image"
               />

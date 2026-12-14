@@ -114,7 +114,7 @@ function About() {
             {/* GRADUATION PHOTO */}
             <div className="about-extra-photo">
               <img
-                src="/graduation.jpg"
+                src="/graduation-optimized.webp"
                 alt="Gretta celebrating her graduation"
               />
 
